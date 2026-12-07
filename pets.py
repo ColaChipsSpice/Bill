@@ -6,8 +6,10 @@ goal=input("Which pet do you want? ").strip().lower()
 
 pcash=int(input("How many gingerbread do you have? "))
 
+sum = int(input("How many " + goal + " do you want? "))
+
 if goal in pets:
-    amount = pets[goal] - pcash
+    amount = (pets[goal]*sum) - pcash
     if amount <= 0:
         print(f"You have enough gingerbread for {goal.title()}!")
     else:
